@@ -1,0 +1,17 @@
+flowchart TD
+    A[User] --> B[CustomTkinter Desktop GUI]
+    B --> C[Chatbot Engine]
+    C --> D[Text Preprocessing]
+    D --> E[TF-IDF Vectorizer]
+    E --> F[Trained Machine Learning Model]
+    F --> G[Intent Prediction]
+    G --> H[Confidence Threshold]
+    H --> I[Response Selection]
+    I --> J[intents.json]
+    J --> K[Assistant Response]
+    K --> B
+
+    L[Training Dataset] --> M[Model Training]
+    M --> N[Algorithm Comparison]
+    N --> O[Selected Model]
+    O --> F

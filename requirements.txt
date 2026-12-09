@@ -1,0 +1,8 @@
+customtkinter
+scikit-learn
+numpy
+scipy
+joblib
+threadpoolctl
+pillow
+pyinstaller

@@ -1,0 +1,346 @@
+
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": [
+          "hello",
+          "hi",
+          "hey",
+          "good morning",
+          "good afternoon",
+          "good evening",
+          "hello there",
+          "hi there",
+          "hey assistant",
+          "howdy",
+          "good day",
+          "is anyone there",
+          "are you available",
+          "nice to meet you",
+          "hello chatbot",
+          "hi chatbot",
+          "hey there",
+          "greetings",
+          "can we talk",
+          "let us start"
+        ],
+        "responses": [
+          "Hello! How can I help you today?",
+          "Hi there! What would you like to learn?",
+          "Welcome! I am ready to answer your questions.",
+          "Hello! Feel free to ask me anything about AI and programming."
+        ]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": [
+          "goodbye",
+          "bye",
+          "see you later",
+          "talk to you later",
+          "have a nice day",
+          "see you soon",
+          "I am leaving",
+          "I have to go",
+          "catch you later",
+          "farewell",
+          "bye bye",
+          "see you next time",
+          "that is all for now",
+          "I will come back later",
+          "thanks and goodbye",
+          "end this conversation",
+          "stop chatting",
+          "I am done",
+          "until next time",
+          "have a good evening"
+        ],
+        "responses": [
+          "Goodbye! Have a great day.",
+          "See you later! Keep learning.",
+          "It was nice talking with you. Goodbye!",
+          "Take care and come back whenever you need help."
+        ]
+      },
+      {
+        "tag": "thanks",
+        "patterns": [
+          "thank you",
+          "thanks",
+          "thank you very much",
+          "thanks a lot",
+          "many thanks",
+          "I appreciate it",
+          "that was helpful",
+          "great help",
+          "you helped me",
+          "I am grateful",
+          "thanks for your help",
+          "excellent answer",
+          "that is useful",
+          "I appreciate your answer",
+          "you are helpful",
+          "thank you assistant",
+          "thanks chatbot",
+          "much appreciated",
+          "that solved my problem",
+          "I really appreciate your help"
+        ],
+        "responses": [
+          "You are welcome!",
+          "Happy to help!",
+          "Glad I could help you.",
+          "You are always welcome. Keep learning!"
+        ]
+      },
+      {
+        "tag": "introduction",
+        "patterns": [
+          "who are you",
+          "what are you",
+          "tell me about yourself",
+          "introduce yourself",
+          "what is your name",
+          "who created you",
+          "what can I call you",
+          "are you a human",
+          "are you a robot",
+          "are you an AI assistant",
+          "what is your purpose",
+          "tell me your name",
+          "what do you do",
+          "who developed this chatbot",
+          "are you a computer program",
+          "what kind of assistant are you",
+          "describe yourself",
+          "what are you designed for",
+          "can you introduce yourself",
+          "what is this application"
+        ],
+        "responses": [
+          "I am Smart AI Assistant, a desktop chatbot built with Python and Machine Learning.",
+          "I am an AI chatbot that uses Natural Language Processing and Machine Learning to understand messages.",
+          "I am a Python-based desktop assistant designed to answer questions about programming and artificial intelligence.",
+          "I am Smart AI Assistant. My purpose is to demonstrate how machine learning can power a chatbot."
+        ]
+      },
+      {
+        "tag": "help",
+        "patterns": [
+          "help me",
+          "can you help me",
+          "I need assistance",
+          "what can you help me with",
+          "show me what you can do",
+          "how can you assist me",
+          "I need some help",
+          "give me some guidance",
+          "what topics do you support",
+          "how do I use this chatbot",
+          "can you guide me",
+          "I have a question",
+          "where should I start",
+          "please assist me",
+          "I need information",
+          "what questions can I ask",
+          "tell me your capabilities",
+          "can you explain your features",
+          "I am confused",
+          "show available topics"
+        ],
+        "responses": [
+          "I can help you learn about Python, Artificial Intelligence, Machine Learning, NLP, and chatbots.",
+          "Ask me questions about programming, AI concepts, or machine learning algorithms.",
+          "You can start by asking what Python, Machine Learning, or Natural Language Processing means.",
+          "I am designed to answer questions about AI and programming topics."
+        ]
+      },
+      {
+        "tag": "python",
+        "patterns": [
+          "what is python",
+          "explain python programming",
+          "tell me about python",
+          "why is python popular",
+          "what is python used for",
+          "is python easy to learn",
+          "what are python features",
+          "what is python language",
+          "how does python work",
+          "what can I build with python",
+          "is python a programming language",
+          "what is python syntax",
+          "what are python applications",
+          "why should I learn python",
+          "what is a python script",
+          "explain python for beginners",
+          "what is the purpose of python",
+          "can python be used for AI",
+          "what makes python useful",
+          "where is python commonly used"
+        ],
+        "responses": [
+          "Python is a high-level, general-purpose programming language known for its readable syntax.",
+          "Python is used in web development, automation, data science, artificial intelligence, and machine learning.",
+          "Python is popular because it is relatively easy to learn and has a large ecosystem of libraries.",
+          "You can use Python to build websites, desktop applications, automation tools, and AI systems."
+        ]
+      },
+      {
+        "tag": "artificial_intelligence",
+        "patterns": [
+          "what is artificial intelligence",
+          "explain artificial intelligence",
+          "what does AI mean",
+          "tell me about AI",
+          "what is the meaning of AI",
+          "how does artificial intelligence work",
+          "what are AI applications",
+          "where is artificial intelligence used",
+          "what is an intelligent machine",
+          "what is the goal of AI",
+          "how is AI used in daily life",
+          "what are examples of artificial intelligence",
+          "can machines show intelligence",
+          "what is AI technology",
+          "why is artificial intelligence important",
+          "what are the benefits of AI",
+          "what are the limitations of AI",
+          "how does AI help humans",
+          "what problems can AI solve",
+          "what is the future of artificial intelligence"
+        ],
+        "responses": [
+          "Artificial Intelligence is a field of computer science focused on creating systems that perform tasks requiring human-like intelligence.",
+          "AI systems can perform tasks such as recognizing images, understanding language, making predictions, and solving problems.",
+          "Artificial Intelligence is used in healthcare, education, transportation, finance, and many other fields.",
+          "The main goal of AI is to build systems that can perform intelligent tasks."
+        ]
+      },
+      {
+        "tag": "machine_learning",
+        "patterns": [
+          "what is machine learning",
+          "explain machine learning",
+          "tell me about machine learning",
+          "how does machine learning work",
+          "what is ML",
+          "what does ML mean",
+          "how do computers learn from data",
+          "what is learning from data",
+          "what are machine learning applications",
+          "where is machine learning used",
+          "why is machine learning important",
+          "what are the types of machine learning",
+          "how does a machine learning model learn",
+          "what is a training dataset",
+          "what is model training",
+          "what is prediction in machine learning",
+          "what is supervised learning",
+          "what is unsupervised learning",
+          "what is reinforcement learning",
+          "how is machine learning different from traditional programming"
+        ],
+        "responses": [
+          "Machine Learning is a branch of AI that enables computers to learn patterns from data and make predictions.",
+          "Machine Learning models learn from training data instead of relying only on manually written rules.",
+          "Common types of Machine Learning include supervised learning, unsupervised learning, and reinforcement learning.",
+          "Machine Learning is used in recommendation systems, spam detection, image recognition, and forecasting."
+        ]
+      },
+      {
+        "tag": "nlp",
+        "patterns": [
+          "what is NLP",
+          "what is natural language processing",
+          "explain natural language processing",
+          "how do computers understand language",
+          "what does NLP stand for",
+          "tell me about NLP",
+          "how does NLP work",
+          "what are NLP applications",
+          "where is natural language processing used",
+          "how can computers process text",
+          "what is text analysis",
+          "what is language processing in AI",
+          "how does a computer understand sentences",
+          "what is sentiment analysis",
+          "what is text classification",
+          "what is tokenization in NLP",
+          "what is text preprocessing",
+          "how is NLP used in chatbots",
+          "can machines understand human language",
+          "why is NLP important"
+        ],
+        "responses": [
+          "Natural Language Processing is a field of AI that helps computers process and understand human language.",
+          "NLP allows computers to analyze, classify, and interpret text or spoken language.",
+          "Common NLP applications include chatbots, translation, sentiment analysis, and speech recognition.",
+          "NLP is important because it helps people communicate with computers using natural language."
+        ]
+      },
+      {
+        "tag": "chatbot",
+        "patterns": [
+          "what is a chatbot",
+          "explain chatbots",
+          "how does a chatbot work",
+          "what is an AI chatbot",
+          "tell me about chatbots",
+          "what are chatbot applications",
+          "why are chatbots useful",
+          "where are chatbots used",
+          "what is a conversational agent",
+          "how do I build a chatbot",
+          "what are the types of chatbots",
+          "what is a rule based chatbot",
+          "what is an intelligent chatbot",
+          "how does a chatbot answer questions",
+          "what makes a chatbot smart",
+          "what is the purpose of a chatbot",
+          "can chatbots understand human language",
+          "what technology is used in chatbots",
+          "how are chatbots used in customer service",
+          "what are the benefits of chatbots"
+        ],
+        "responses": [
+          "A chatbot is a software application designed to communicate with users through text or voice.",
+          "Chatbots can use predefined rules, machine learning, or large language models to generate or select responses.",
+          "Chatbots are commonly used in customer support, education, online shopping, and information services.",
+          "A machine learning chatbot can classify user messages and select suitable responses based on its training data."
+        ]
+      },
+      {
+        "tag": "machine_learning_algorithm",
+        "patterns": [
+          "what is a machine learning algorithm",
+          "explain machine learning algorithms",
+          "what algorithms are used in machine learning",
+          "tell me about ML algorithms",
+          "what is naive bayes",
+          "explain the naive bayes algorithm",
+          "what is a decision tree algorithm",
+          "what is a random forest algorithm",
+          "what is the K nearest neighbors algorithm",
+          "what is logistic regression",
+          "what is linear regression",
+          "what is a support vector machine",
+          "what is an algorithm in machine learning",
+          "how do ML algorithms work",
+          "which algorithms classify data",
+          "what is a classification algorithm",
+          "what is a clustering algorithm",
+          "what algorithm is used for text classification",
+          "how does naive bayes classify text",
+          "what algorithm does this chatbot use"
+        ],
+        "responses": [
+          "A Machine Learning algorithm is a method that learns patterns from data to make predictions or decisions.",
+          "Examples of Machine Learning algorithms include Naive Bayes, Decision Trees, Random Forest, and Support Vector Machines.",
+          "This chatbot uses the Multinomial Naive Bayes algorithm to classify text into predefined intents.",
+          "Different algorithms are suitable for different tasks, such as classification, regression, and clustering."
+        ]
+      }
+    ]
+  }
